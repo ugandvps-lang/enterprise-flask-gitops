@@ -4,7 +4,7 @@ metadata:
   name: enterprise-flask-app
   namespace: enterprise-dev
 spec:
-  replicas: 2
+  replicas: 3
   selector:
     matchLabels:
       app: enterprise-flask-app
